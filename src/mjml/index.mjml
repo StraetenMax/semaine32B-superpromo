@@ -105,53 +105,53 @@
       </mj-column>
     </mj-section>
     <mj-section>
-      <mj-column>
-        <mj-text>Système Mesh Orbi WiFi 6 AX4200 & AX1800</mj-text>
-        <mj-text>Code promo cumulable</mj-text>
+      <mj-column width="100%">
+        <mj-text padding="0" align="center">Système Mesh Orbi WiFi 6 AX4200 & AX1800</mj-text>
+        <mj-text padding="0" align="center">Code promo cumulable</mj-text>
       </mj-column>
-      <mj-column>
-        <mj-image src="./images/promotionOrbi.jpg" alt=""/>
+      <mj-column width="100%">
+        <mj-image padding="0" align="center" width="700px" src="./images/promotionOrbi.jpg" alt=""/>
       </mj-column>
-      <mj-column>
+      <mj-column width="50%">
         <mj-image src="./images/rbk752.jpg" alt=""/>
-        <mj-text>Système Mesh Orbi WiFi 6 AX4200</mj-text>
-        <mj-text>(RBK752) Jusqu'à 350m2</mj-text>
-        <mj-text>499.99€ 379.99€</mj-text>
+        <mj-text padding="0" align="center">Système Mesh Orbi WiFi 6 AX4200</mj-text>
+        <mj-text padding="0" align="center">(RBK752) Jusqu'à 350m2</mj-text>
+        <mj-text padding="0" align="center">499.99€ 379.99€</mj-text>
         <mj-button>J'en profite</mj-button>
       </mj-column>
-      <mj-column>
+      <mj-column width="50%">
         <mj-image src="./images/rbk753.jpg" alt=""/>
-        <mj-text>Système Mesh Orbi WiFi 6 AX4200</mj-text>
-        <mj-text>(RBK753) Jusqu'à 525m2</mj-text>
-        <mj-text>699.99€ 559.99€</mj-text>
+        <mj-text padding="0" align="center">Système Mesh Orbi WiFi 6 AX4200</mj-text>
+        <mj-text padding="0" align="center">(RBK753) Jusqu'à 525m2</mj-text>
+        <mj-text padding="0" align="center">699.99€ 559.99€</mj-text>
         <mj-button>J'en profite</mj-button>
       </mj-column>
-      <mj-column>
+      <mj-column width="50%">
         <mj-image src="./images/rbk754.jpg" alt=""/>
-        <mj-text>Système Mesh Orbi WiFi 6 AX4200</mj-text>
-        <mj-text>(RBK754) Jusqu'à 700m2</mj-text>
-        <mj-text>979.99€ 739.99€</mj-text>
+        <mj-text padding="0" align="center">Système Mesh Orbi WiFi 6 AX4200</mj-text>
+        <mj-text padding="0" align="center">(RBK754) Jusqu'à 700m2</mj-text>
+        <mj-text padding="0" align="center">979.99€ 739.99€</mj-text>
         <mj-button>J'en profite</mj-button>
       </mj-column>
-      <mj-column>
+      <mj-column width="50%">
         <mj-image src="./images/rbk755.jpg" alt=""/>
-        <mj-text>Système Mesh Orbi WiFi 6 AX4200</mj-text>
-        <mj-text>(RBK755) Jusqu'à 800m2</mj-text>
-        <mj-text>1 099.99€ 849.99€</mj-text>
+        <mj-text padding="0" align="center">Système Mesh Orbi WiFi 6 AX4200</mj-text>
+        <mj-text padding="0" align="center">(RBK755) Jusqu'à 800m2</mj-text>
+        <mj-text padding="0" align="center">1 099.99€ 849.99€</mj-text>
         <mj-button>J'en profite</mj-button>
       </mj-column>
-      <mj-column>
+      <mj-column width="50%">
         <mj-image src="./images/rbk352.jpg" alt=""/>
-        <mj-text>Système Mesh Orbi WiFi 6 AX1800</mj-text>
-        <mj-text>(RBK352) Jusqu'à 200m2</mj-text>
-        <mj-text>249.99€ 209.99€</mj-text>
+        <mj-text padding="0" align="center">Système Mesh Orbi WiFi 6 AX1800</mj-text>
+        <mj-text padding="0" align="center">(RBK352) Jusqu'à 200m2</mj-text>
+        <mj-text padding="0" align="center">249.99€ 209.99€</mj-text>
         <mj-button>J'en profite</mj-button>
       </mj-column>
-      <mj-column>
+      <mj-column width="50%">
         <mj-image src="./images/rbk353.jpg" alt=""/>
-        <mj-text>Système Mesh Orbi WiFi 6 AX1800</mj-text>
-        <mj-text>(RBK353) Jusqu'à 300m2</mj-text>
-        <mj-text>349.99€ 299.99€</mj-text>
+        <mj-text padding="0" align="center">Système Mesh Orbi WiFi 6 AX1800</mj-text>
+        <mj-text padding="0" align="center">(RBK353) Jusqu'à 300m2</mj-text>
+        <mj-text padding="0" align="center">349.99€ 299.99€</mj-text>
         <mj-button>J'en profite</mj-button>
       </mj-column>
     </mj-section>
