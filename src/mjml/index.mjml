@@ -54,19 +54,22 @@
       <mj-column width="100%">
         <mj-image padding="0" align="center" width="700px" src="./images/illustration.jpg" alt=""/>
       </mj-column>
+      <mj-column padding="20px 50px" width="100%">
+        <mj-image padding="0" align="center" width="400px" src="http://gen.sendtric.com/countdown/wvz8abtq4b" alt=""/>
+      </mj-column>
     </mj-section>
     <mj-section padding="15px 25px" mj-class="bgW">
       <mj-column padding="10px" padding-bottom="20px" width="100%" border="1px solid #CECECE">
         <mj-text padding="0" padding-bottom="20px" align="center" mj-class="T26-500 cB" letter-spacing="0.5px">C'est maintenant ou jamais</mj-text>
-        <mj-text padding="0" padding-bottom="20px" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Vite ! Plus que quelques jours avant la fin de nos offres* en cours sur le support mural offert et le code promo "Orbi10". </mj-text>
-        <mj-text padding="0" padding-bottom="20px" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Les Systèmes Mesh Orbi WiFi 6 sont parfaits pour profiter de la Fibre, streamer en 4k/8k, jouer en ligne, télécharger et bien plus encore avec le meilleur WiFi partout chez vous. </mj-text>
-        <mj-button>Découvrir</mj-button>
+        <mj-text padding="0" padding-bottom="20px" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Vite ! Plus que quelques jours avant la fin de nos offres* en cours sur le support mural offert et le code promo "<span style="font-weight:700">Orbi10</span>".</mj-text>
+        <mj-text padding="0" padding-bottom="20px" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px"><span style="font-weight:700">Les Systèmes Mesh Orbi WiFi 6</span> sont parfaits pour profiter de la Fibre, streamer en 4k/8k, jouer en ligne, télécharger et bien plus encore avec le meilleur WiFi partout chez vous.</mj-text>
+        <mj-button mj-class="bgB">Découvrir</mj-button>
       </mj-column>
     </mj-section>
     <mj-section padding="0" mj-class="bgW">
       <mj-column padding="25px 35px" width="100%" mj-class="bgB">
         <mj-text padding="0" align="center" mj-class="T25-300 cTW" letter-spacing="2px">Système Mesh Orbi WiFi 6 AX6000</mj-text>
-        <mj-text padding="0" align="center" mj-class="T25-300 cTW" letter-spacing="2px">Support Mural offert</mj-text>
+        <mj-text padding="0" align="center" mj-class="T25-300 cTW" letter-spacing="2px"><span style="font-weight:700;">Support Mural offert</span></mj-text>
       </mj-column>
       <mj-column width="100%">
         <mj-image padding="0" align="center" width="700px" src="./images/promotionMural.jpg" alt=""/>
@@ -75,51 +78,51 @@
         <mj-image padding="0" align="center" width="275px" src="./images/rbk852.jpg" alt=""/>
         <mj-spacer height="10px"/>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Système Mesh Orbi WiFi 6 AX6000</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK852) Jusqu'à 460 m2</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">+ 1 support mural offert</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">819.99€ 799.99€</mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK852) Jusqu'à <span style="font-weight:700;">460m<sup style="font-size:10px;line-height:0;">2</sup></span></mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px"><span style="color:#00a3de;">+ 1 support mural offert</span></mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px"><span style="color:#ff0000;text-decoration:line-through">819.99€</span> <span style="color:#00a3de;font-weight:700;">799.99€</span></mj-text>
         <mj-spacer height="20px"></mj-spacer>
-        <mj-button>J'en profite</mj-button>
+        <mj-button mj-class="bgB">J'en profite</mj-button>
         <mj-spacer height="40px"/>
       </mj-column>
       <mj-column padding="10px" width="50%">
         <mj-image padding="0" align="center" width="275px" src="./images/rbk853.jpg" alt=""/>
         <mj-spacer height="10px"/>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Système Mesh Orbi WiFi 6 AX6000</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK853) Jusqu'à 690 m2</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">+ 2 supports muraux offerts</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">1139.99€ 1069.99€</mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK853) Jusqu'à <span style="font-weight:700;">690m<sup style="font-size:10px;line-height:0;">2</sup></span></mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px"><span style="color:#00a3de;">+ 2 supports muraux offerts</span></mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px"><span style="color:#ff0000;text-decoration:line-through">1139.99€</span> <span style="color:#00a3de;font-weight:700;">1069.99€</span></mj-text>
         <mj-spacer height="20px"/>
-        <mj-button>J'en profite</mj-button>
+        <mj-button mj-class="bgB">J'en profite</mj-button>
         <mj-spacer height="40px"/>
       </mj-column>
       <mj-column padding="10px" width="50%">
         <mj-image padding="0" align="center" width="275px" src="./images/rbk854.jpg" alt=""/>
         <mj-spacer height="10px"/>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Système Mesh Orbi WiFi 6 AX6000</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK854) Jusqu'à 920 m2</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">+ 3 supports muraux offerts</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">1609.99€ 1469.99€</mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK854) Jusqu'à <span style="font-weight:700;">920m<sup style="font-size:10px;line-height:0;">2</sup></span></mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px"><span style="color:#00a3de;">+ 3 supports muraux offerts</span></mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px"><span style="color:#ff0000;text-decoration:line-through">1609.99€</span> <span style="color:#00a3de;font-weight:700;">1469.99€</span></mj-text>
         <mj-spacer height="20px"/>
-        <mj-button>J'en profite</mj-button>
+        <mj-button mj-class="bgB">J'en profite</mj-button>
         <mj-spacer height="40px"/>
       </mj-column>
       <mj-column padding="10px" width="50%">
         <mj-image padding="0" align="center" width="275px" src="./images/rbk855.jpg" alt=""/>
         <mj-spacer height="10px"/>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Système Mesh Orbi WiFi 6 AX6000</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK855) Jusqu'à 1150 m2</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">+ 4 supports muraux offerts</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">2079.99€ 1829.99€</mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK855) Jusqu'à <span style="font-weight:700;">1150m<sup style="font-size:10px;line-height:0;">2</sup></span></mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px"><span style="color:#00a3de;">+ 4 supports muraux offerts</span></mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px"><span style="color:#ff0000;text-decoration:line-through">2079.99€</span> <span style="color:#00a3de;font-weight:700;">1829.99€</span></mj-text>
         <mj-spacer height="20px"/>
-        <mj-button>J'en profite</mj-button>
+        <mj-button mj-class="bgB">J'en profite</mj-button>
         <mj-spacer height="40px"/>
       </mj-column>
     </mj-section>
     <mj-section padding="0" mj-class="bgW">
       <mj-column padding="25px 35px" width="100%" mj-class="bgB">
         <mj-text padding="0" align="center" mj-class="T25-300 cTW" letter-spacing="2px">Système Mesh Orbi WiFi 6 AX4200 & AX1800</mj-text>
-        <mj-text padding="0" align="center" mj-class="T25-300 cTW" letter-spacing="2px">Code promo cumulable</mj-text>
+        <mj-text padding="0" align="center" mj-class="T25-300 cTW" letter-spacing="2px"><span style="font-weight:700;">Code promo cumulable</span></mj-text>
       </mj-column>
       <mj-column width="100%">
         <mj-image padding="0" align="center" width="700px" src="./images/promotionOrbi.jpg" alt=""/>
@@ -128,60 +131,60 @@
         <mj-image padding="0" align="center" width="275px" src="./images/rbk752.jpg" alt=""/>
         <mj-spacer height="10px"/>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Système Mesh Orbi WiFi 6 AX4200</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK752) Jusqu'à 350m2</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">499.99€ 379.99€</mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK752) Jusqu'à <span style="font-weight:700;">350m<sup style="font-size:10px;line-height:0;">2</sup></span></mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px"><span style="color:#ff0000;text-decoration:line-through">499.99€</span> <span style="color:#00a3de;font-weight:700;">379.99€</span></mj-text>
         <mj-spacer height="20px"/>
-        <mj-button>J'en profite</mj-button>
+        <mj-button mj-class="bgB">J'en profite</mj-button>
         <mj-spacer height="40px"/>
       </mj-column>
       <mj-column padding="10px" width="50%">
         <mj-image padding="0" align="center" width="275px" src="./images/rbk753.jpg" alt=""/>
         <mj-spacer height="10px"/>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Système Mesh Orbi WiFi 6 AX4200</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK753) Jusqu'à 525m2</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">699.99€ 559.99€</mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK753) Jusqu'à <span style="font-weight:700;">525m<sup style="font-size:10px;line-height:0;">2</sup></span></mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px"><span style="color:#ff0000;text-decoration:line-through">699.99€</span> <span style="color:#00a3de;font-weight:700;">559.99€</span></mj-text>
         <mj-spacer height="20px"/>
-        <mj-button>J'en profite</mj-button>
+        <mj-button mj-class="bgB">J'en profite</mj-button>
         <mj-spacer height="40px"/>
       </mj-column>
       <mj-column padding="10px" width="50%">
         <mj-image padding="0" align="center" width="275px" src="./images/rbk754.jpg" alt=""/>
         <mj-spacer height="10px"/>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Système Mesh Orbi WiFi 6 AX4200</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK754) Jusqu'à 700m2</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">979.99€ 739.99€</mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK754) Jusqu'à <span style="font-weight:700;">700m<sup style="font-size:10px;line-height:0;">2</sup></span></mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px"><span style="color:#ff0000;text-decoration:line-through">979.99€</span> <span style="color:#00a3de;font-weight:700;">739.99€</span></mj-text>
         <mj-spacer height="20px"/>
-        <mj-button>J'en profite</mj-button>
+        <mj-button mj-class="bgB">J'en profite</mj-button>
         <mj-spacer height="40px"/>
       </mj-column>
       <mj-column padding="10px" width="50%">
         <mj-image padding="0" align="center" width="275px" src="./images/rbk755.jpg" alt=""/>
         <mj-spacer height="10px"/>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Système Mesh Orbi WiFi 6 AX4200</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK755) Jusqu'à 800m2</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">1 099.99€ 849.99€</mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK755) Jusqu'à <span style="font-weight:700;">800m<sup style="font-size:10px;line-height:0;">2</sup></span></mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px"><span style="color:#ff0000;text-decoration:line-through">1 099.99€</span> <span style="color:#00a3de;font-weight:700;">849.99€</span></mj-text>
         <mj-spacer height="20px"/>
-        <mj-button>J'en profite</mj-button>
+        <mj-button mj-class="bgB">J'en profite</mj-button>
         <mj-spacer height="40px"/>
       </mj-column>
       <mj-column padding="10px" width="50%">
         <mj-image padding="0" align="center" width="275px" src="./images/rbk352.jpg" alt=""/>
         <mj-spacer height="10px"/>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Système Mesh Orbi WiFi 6 AX1800</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK352) Jusqu'à 200m2</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">249.99€ 209.99€</mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK352) Jusqu'à <span style="font-weight:700;">200m<sup style="font-size:10px;line-height:0;">2</sup></span></mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px"><span style="color:#ff0000;text-decoration:line-through">249.99€</span> <span style="color:#00a3de;font-weight:700;">209.99€</span></mj-text>
         <mj-spacer height="20px"/>
-        <mj-button>J'en profite</mj-button>
+        <mj-button mj-class="bgB">J'en profite</mj-button>
         <mj-spacer height="40px"/>
       </mj-column>
       <mj-column padding="10px" width="50%">
         <mj-image padding="0" align="center" width="275px" src="./images/rbk353.jpg" alt=""/>
         <mj-spacer height="10px"/>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Système Mesh Orbi WiFi 6 AX1800</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK353) Jusqu'à 300m2</mj-text>
-        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">349.99€ 299.99€</mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK353) Jusqu'à <span style="font-weight:700;">300m<sup style="font-size:10px;line-height:0;">2</sup></span></mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px"><span style="color:#ff0000;text-decoration:line-through">349.99€</span> <span style="color:#00a3de;font-weight:700;">299.99€</span></mj-text>
         <mj-spacer height="20px"/>
-        <mj-button>J'en profite</mj-button>
+        <mj-button mj-class="bgB">J'en profite</mj-button>
         <mj-spacer height="40px"/>
       </mj-column>
     </mj-section>
