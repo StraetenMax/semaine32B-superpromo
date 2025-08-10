@@ -63,45 +63,57 @@
         <mj-button>Découvrir</mj-button>
       </mj-column>
     </mj-section>
-    <mj-section>
-      <mj-column width="100%" mj-class="bgB">
+    <mj-section padding="0" mj-class="bgW">
+      <mj-column padding="25px 35px" width="100%" mj-class="bgB">
         <mj-text padding="0" align="center" mj-class="T25-300 cTW" letter-spacing="2px">Système Mesh Orbi WiFi 6 AX6000</mj-text>
         <mj-text padding="0" align="center" mj-class="T25-300 cTW" letter-spacing="2px">Support Mural offert</mj-text>
       </mj-column>
       <mj-column width="100%">
         <mj-image padding="0" align="center" width="700px" src="./images/promotionMural.jpg" alt=""/>
       </mj-column>
-      <mj-column width="50%">
-        <mj-image src="./images/rbk852.jpg" alt=""/>
+      <mj-column padding="10px" width="50%">
+        <mj-image padding="0" align="center" width="275px" src="./images/rbk852.jpg" alt=""/>
+        <mj-spacer height="10px"/>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Système Mesh Orbi WiFi 6 AX6000</mj-text>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK852) Jusqu'à 460 m2</mj-text>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">+ 1 support mural offert</mj-text>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">819.99€ 799.99€</mj-text>
+        <mj-spacer height="20px"></mj-spacer>
         <mj-button>J'en profite</mj-button>
+        <mj-spacer height="40px"/>
       </mj-column>
-      <mj-column width="50%">
-        <mj-image src="./images/rbk853.jpg" alt=""/>
+      <mj-column padding="10px" width="50%">
+        <mj-image padding="0" align="center" width="275px" src="./images/rbk853.jpg" alt=""/>
+        <mj-spacer height="10px"/>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Système Mesh Orbi WiFi 6 AX6000</mj-text>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK853) Jusqu'à 690 m2</mj-text>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">+ 2 supports muraux offerts</mj-text>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">1139.99€ 1069.99€</mj-text>
+        <mj-spacer height="20px"/>
         <mj-button>J'en profite</mj-button>
+        <mj-spacer height="40px"/>
       </mj-column>
-      <mj-column width="50%">
-        <mj-image src="./images/rbk854.jpg" alt=""/>
+      <mj-column padding="10px" width="50%">
+        <mj-image padding="0" align="center" width="275px" src="./images/rbk854.jpg" alt=""/>
+        <mj-spacer height="10px"/>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Système Mesh Orbi WiFi 6 AX6000</mj-text>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK854) Jusqu'à 920 m2</mj-text>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">+ 3 supports muraux offerts</mj-text>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">1609.99€ 1469.99€</mj-text>
+        <mj-spacer height="20px"/>
         <mj-button>J'en profite</mj-button>
+        <mj-spacer height="40px"/>
       </mj-column>
-      <mj-column width="50%">
-        <mj-image src="./images/rbk855.jpg" alt=""/>
+      <mj-column padding="10px" width="50%">
+        <mj-image padding="0" align="center" width="275px" src="./images/rbk855.jpg" alt=""/>
+        <mj-spacer height="10px"/>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Système Mesh Orbi WiFi 6 AX6000</mj-text>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK855) Jusqu'à 1150 m2</mj-text>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">+ 4 supports muraux offerts</mj-text>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">2079.99€ 1829.99€</mj-text>
+        <mj-spacer height="20px"/>
         <mj-button>J'en profite</mj-button>
+        <mj-spacer height="40px"/>
       </mj-column>
     </mj-section>
     <mj-section>
