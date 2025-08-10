@@ -84,7 +84,7 @@
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Système Mesh Orbi WiFi 6 AX6000</mj-text>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">(RBK853) Jusqu'à 690 m2</mj-text>
         <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">+ 2 supports muraux offerts</mj-text>
-        <mj-text padding="0" align="center">1139.99€ 1069.99€</mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">1139.99€ 1069.99€</mj-text>
         <mj-button>J'en profite</mj-button>
       </mj-column>
       <mj-column width="50%">
