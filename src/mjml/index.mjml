@@ -17,7 +17,7 @@
       <mj-class name="T32-300" font-family="&quot;Source Sans 3&quot;, Arial, Helvetica, sans-serif" font-style="normal" font-size="32px" line-height="50px" font-weight="300"/>
       <mj-class name="T30-500" font-family="&quot;Source Sans 3&quot;, Arial, Helvetica, sans-serif" font-style="normal" font-size="30px" line-height="40px" font-weight="500"/>
       <mj-class name="T25-300" font-family="&quot;Source Sans 3&quot;, Arial, Helvetica, sans-serif" font-style="normal" font-size="25px" line-height="40px" font-weight="300"/>
-      <mj-class name="T26-500" font-family="&quot;Source Sans 3&quot;, Arial, Helvetica, sans-serif" font-style="normal" font-size="26px" line-height="30px" font-weight="500"/>
+      <mj-class name="T26-500" font-family="&quot;Source Sans 3&quot;, Arial, Helvetica, sans-serif" font-style="normal" font-size="26px" line-height="35px" font-weight="500"/>
       <mj-class name="T17-500" font-family="&quot;Source Sans 3&quot;, Arial, Helvetica, sans-serif" font-style="normal" font-size="17px" line-height="25px" font-weight="500"/>
       <mj-class name="T15-300" font-family="&quot;Source Sans 3&quot;, Arial, Helvetica, sans-serif" font-style="normal" font-size="15px" line-height="18px" font-weight="300"/>
       <mj-class name="T12-400" font-family="Arial, Helvetica, sans-serif" font-style="normal" font-size="12px" line-height="13px" font-weight="400"/>
@@ -48,8 +48,8 @@
       </mj-group>
     </mj-section>
     <mj-section>
-      <mj-column width="100%">
-        <mj-text padding="0" align="center">Dernière chance avant la fin des promos</mj-text>
+      <mj-column width="100%" mj-class="bgB">
+        <mj-text padding="0" align="center" mj-class="T32-300 cTW" letter-spacing="2px">Dernière chance avant la fin des promos</mj-text>
       </mj-column>
       <mj-column width="100%">
         <mj-image padding="0" align="center" width="700px" src="./images/illustration.jpg" alt=""/>
@@ -57,9 +57,9 @@
     </mj-section>
     <mj-section>
       <mj-column width="100%">
-        <mj-text padding="0" align="center">C'est maintenant ou jamais</mj-text>
-        <mj-text padding="0" align="center">Vite ! Plus que quelques jours avant la fin de nos offres* en cours sur le support mural offert et le code promo "Orbi10". </mj-text>
-        <mj-text padding="0" align="center">Les Systèmes Mesh Orbi WiFi 6 sont parfaits pour profiter de la Fibre, streamer en 4k/8k, jouer en ligne, télécharger et bien plus encore avec le meilleur WiFi partout chez vous. </mj-text>
+        <mj-text padding="0" align="center" mj-class="T26-500 cB" letter-spacing="0.5px">C'est maintenant ou jamais</mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Vite ! Plus que quelques jours avant la fin de nos offres* en cours sur le support mural offert et le code promo "Orbi10". </mj-text>
+        <mj-text padding="0" align="center" mj-class="T17-500 cT1" letter-spacing="0.5px">Les Systèmes Mesh Orbi WiFi 6 sont parfaits pour profiter de la Fibre, streamer en 4k/8k, jouer en ligne, télécharger et bien plus encore avec le meilleur WiFi partout chez vous. </mj-text>
         <mj-button>Découvrir</mj-button>
       </mj-column>
     </mj-section>
