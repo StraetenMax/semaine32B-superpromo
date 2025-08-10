@@ -48,18 +48,18 @@
       </mj-group>
     </mj-section>
     <mj-section>
-      <mj-column>
-        <mj-text>Dernière chance avant la fin des promos</mj-text>
+      <mj-column width="100%">
+        <mj-text padding="0" align="center">Dernière chance avant la fin des promos</mj-text>
       </mj-column>
-      <mj-column>
-        <mj-image src="./images/illustration.jpg" alt=""/>
+      <mj-column width="100%">
+        <mj-image padding="0" align="center" width="700px" src="./images/illustration.jpg" alt=""/>
       </mj-column>
     </mj-section>
     <mj-section>
-      <mj-column>
-        <mj-text>C'est maintenant ou jamais</mj-text>
-        <mj-text>Vite ! Plus que quelques jours avant la fin de nos offres* en cours sur le support mural offert et le code promo "Orbi10". </mj-text>
-        <mj-text>Les Systèmes Mesh Orbi WiFi 6 sont parfaits pour profiter de la Fibre, streamer en 4k/8k, jouer en ligne, télécharger et bien plus encore avec le meilleur WiFi partout chez vous. </mj-text>
+      <mj-column width="100%">
+        <mj-text padding="0" align="center">C'est maintenant ou jamais</mj-text>
+        <mj-text padding="0" align="center">Vite ! Plus que quelques jours avant la fin de nos offres* en cours sur le support mural offert et le code promo "Orbi10". </mj-text>
+        <mj-text padding="0" align="center">Les Systèmes Mesh Orbi WiFi 6 sont parfaits pour profiter de la Fibre, streamer en 4k/8k, jouer en ligne, télécharger et bien plus encore avec le meilleur WiFi partout chez vous. </mj-text>
         <mj-button>Découvrir</mj-button>
       </mj-column>
     </mj-section>
