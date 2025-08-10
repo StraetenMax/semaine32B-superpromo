@@ -64,43 +64,43 @@
       </mj-column>
     </mj-section>
     <mj-section>
-      <mj-column>
-        <mj-text>Système Mesh Orbi WiFi 6 AX6000</mj-text>
-        <mj-text>Support Mural offert</mj-text>
+      <mj-column width="100%">
+        <mj-text padding="0" align="center">Système Mesh Orbi WiFi 6 AX6000</mj-text>
+        <mj-text padding="0" align="center">Support Mural offert</mj-text>
       </mj-column>
-      <mj-column>
-        <mj-image src="./images/promotionMural.jpg" alt=""/>
+      <mj-column width="100%">
+        <mj-image padding="0" align="center" width="700px" src="./images/promotionMural.jpg" alt=""/>
       </mj-column>
-      <mj-column>
+      <mj-column width="50%">
         <mj-image src="./images/rbk852.jpg" alt=""/>
-        <mj-text>Système Mesh Orbi WiFi 6 AX6000</mj-text>
-        <mj-text>(RBK852) Jusqu'à 460 m2</mj-text>
-        <mj-text>+ 1 support mural offert</mj-text>
-        <mj-text>819.99€ 799.99€</mj-text>
+        <mj-text padding="0" align="center">Système Mesh Orbi WiFi 6 AX6000</mj-text>
+        <mj-text padding="0" align="center">(RBK852) Jusqu'à 460 m2</mj-text>
+        <mj-text padding="0" align="center">+ 1 support mural offert</mj-text>
+        <mj-text padding="0" align="center">819.99€ 799.99€</mj-text>
         <mj-button>J'en profite </mj-button>
       </mj-column>
-      <mj-column>
+      <mj-column width="50%">
         <mj-image src="./images/rbk853.jpg" alt=""/>
-        <mj-text>Système Mesh Orbi WiFi 6 AX6000</mj-text>
-        <mj-text>(RBK853) Jusqu'à 690 m2</mj-text>
-        <mj-text>+ 2 supports muraux offerts</mj-text>
-        <mj-text>1139.99€ 1069.99€</mj-text>
+        <mj-text padding="0" align="center">Système Mesh Orbi WiFi 6 AX6000</mj-text>
+        <mj-text padding="0" align="center">(RBK853) Jusqu'à 690 m2</mj-text>
+        <mj-text padding="0" align="center">+ 2 supports muraux offerts</mj-text>
+        <mj-text padding="0" align="center">1139.99€ 1069.99€</mj-text>
         <mj-button>J'en profite</mj-button>
       </mj-column>
-      <mj-column>
+      <mj-column width="50%">
         <mj-image src="./images/rbk854.jpg" alt=""/>
-        <mj-text>Système Mesh Orbi WiFi 6 AX6000</mj-text>
-        <mj-text>(RBK854) Jusqu'à 920 m2</mj-text>
-        <mj-text>+ 3 supports muraux offerts</mj-text>
-        <mj-text>1609.99€ 1469.99€</mj-text>
+        <mj-text padding="0" align="center">Système Mesh Orbi WiFi 6 AX6000</mj-text>
+        <mj-text padding="0" align="center">(RBK854) Jusqu'à 920 m2</mj-text>
+        <mj-text padding="0" align="center">+ 3 supports muraux offerts</mj-text>
+        <mj-text padding="0" align="center">1609.99€ 1469.99€</mj-text>
         <mj-button>J'en profite</mj-button>
       </mj-column>
-      <mj-column>
+      <mj-column width="50%">
         <mj-image src="./images/rbk855.jpg" alt=""/>
-        <mj-text>Système Mesh Orbi WiFi 6 AX6000</mj-text>
-        <mj-text>(RBK855) Jusqu'à 1150 m2</mj-text>
-        <mj-text>+ 4 supports muraux offerts</mj-text>
-        <mj-text>2079.99€ 1829.99€</mj-text>
+        <mj-text padding="0" align="center">Système Mesh Orbi WiFi 6 AX6000</mj-text>
+        <mj-text padding="0" align="center">(RBK855) Jusqu'à 1150 m2</mj-text>
+        <mj-text padding="0" align="center">+ 4 supports muraux offerts</mj-text>
+        <mj-text padding="0" align="center">2079.99€ 1829.99€</mj-text>
         <mj-button>J'en profite</mj-button>
       </mj-column>
     </mj-section>
